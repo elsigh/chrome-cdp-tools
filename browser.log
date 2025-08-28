@@ -1,0 +1,139 @@
+[2025-08-28T20:45:01.921Z] 🚀 Browser logger started
+[2025-08-28T20:45:01.921Z] 📄 New page: http://localhost:3000/
+[2025-08-28T20:45:21.883Z] [NETWORK REQUEST] GET http://localhost:3000/
+[2025-08-28T20:45:21.993Z] [NAVIGATION] http://localhost:3000/
+[2025-08-28T20:45:21.995Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/media/2f13ad8e538108e0-s.p.9b936cf7.woff2
+[2025-08-28T20:45:21.996Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2
+[2025-08-28T20:45:22.002Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__76ee6c42._.css
+[2025-08-28T20:45:22.003Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_d18b31e6._.js
+[2025-08-28T20:45:22.003Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8299_dist_compiled_react-dom-experimental_cjs_react-dom-client_development_e49e5c55.js
+[2025-08-28T20:45:22.003Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_react-dom-experimental_cjs_react-dom_development_e2a767a9.js
+[2025-08-28T20:45:22.003Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_react-dom-experimental_e64362dc._.js
+[2025-08-28T20:45:22.004Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_react-server-dom-turbopack-experimental_04639cb0._.js
+[2025-08-28T20:45:22.004Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_next-devtools_index_38edd7c0.js
+[2025-08-28T20:45:22.004Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_64620c7c._.js
+[2025-08-28T20:45:22.004Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_client_28d0ea1e._.js
+[2025-08-28T20:45:22.004Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_405edd66._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/69652_%40swc_helpers_cjs_77b72907._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_a0ff3932._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/turbopack-_269364af._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_4d98c6cc._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_icon_png_mjs_a63f96a9._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/node_modules__pnpm_62d84ca4._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_7fd899e9._.js
+[2025-08-28T20:45:22.005Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_c56761fe._.js
+[2025-08-28T20:45:22.006Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_layout_tsx_e4621d33._.js
+[2025-08-28T20:45:22.006Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_8417bbde._.js
+[2025-08-28T20:45:22.006Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_not-found_tsx_9038e7e2._.js
+[2025-08-28T20:45:22.006Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_3b9021aa._.js
+[2025-08-28T20:45:22.006Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_global-error_tsx_9038e7e2._.js
+[2025-08-28T20:45:22.007Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_5e72877f._.js
+[2025-08-28T20:45:22.007Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_8157780b._.js
+[2025-08-28T20:45:22.007Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_chunk-LENWM5WE_2f840461.js
+[2025-08-28T20:45:22.007Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_chunk-AFOUTZ6L_84d074bb.js
+[2025-08-28T20:45:22.007Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_a1a25b90._.js
+[2025-08-28T20:45:22.007Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_crypto-browserify_index_fcb57beb.js
+[2025-08-28T20:45:22.007Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_e60069d4._.js
+[2025-08-28T20:45:22.008Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_6ec891f9._.js
+[2025-08-28T20:45:22.008Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_image_dda828a1.js
+[2025-08-28T20:45:22.008Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_hi_index_esm_1a6372a5.js
+[2025-08-28T20:45:22.008Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_md_index_esm_ab8637de.js
+[2025-08-28T20:45:22.008Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_ai_index_esm_a7691665.js
+[2025-08-28T20:45:22.008Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_fa_index_esm_5561b5b7.js
+[2025-08-28T20:45:22.009Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_bi_index_esm_bf4731ac.js
+[2025-08-28T20:45:22.009Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_bs_index_esm_3a104287.js
+[2025-08-28T20:45:22.009Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_vsc_index_esm_d7eba2b3.js
+[2025-08-28T20:45:22.009Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_lib_esm_e8a1d880._.js
+[2025-08-28T20:45:22.009Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/3390a_%40hello-pangea_dnd_dist_dnd_esm_6695663b.js
+[2025-08-28T20:45:22.009Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/node_modules__pnpm_e3f1b2f6._.js
+[2025-08-28T20:45:22.010Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_(dynamic)_(songbook)_layout_tsx_9038e7e2._.js
+[2025-08-28T20:45:22.010Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_(dynamic)_(songbook)_page_tsx_bd05b18d._.js
+[2025-08-28T20:45:22.075Z] [CONSOLE INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2025-08-28T20:45:22.089Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js
+[2025-08-28T20:45:22.089Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_68b3f72a._.js
+[2025-08-28T20:45:22.124Z] [NETWORK REQUEST] GET http://localhost:3000/__nextjs_font/geist-latin.woff2
+[2025-08-28T20:45:22.220Z] [NAVIGATION] http://localhost:3000/
+[2025-08-28T20:45:22.257Z] [NETWORK REQUEST] GET http://localhost:3000/icon.png?icon.f195e279.png
+[2025-08-28T20:45:22.257Z] [NETWORK REQUEST] GET http://localhost:3000/manifest.json
+[2025-08-28T20:45:22.263Z] [CONSOLE LOG] 🎵 Registering service worker via @serwist/turbopack route: /api/serwist/sw.js
+[2025-08-28T20:45:22.263Z] [CONSOLE LOG] 🎵 Current service worker controller: null
+[2025-08-28T20:45:22.270Z] [NETWORK REQUEST] GET http://localhost:3000/icon-512.png
+[2025-08-28T20:45:22.298Z] [CONSOLE INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner.
+[2025-08-28T20:45:22.330Z] [NETWORK REQUEST] GET http://localhost:3000/icon-white-48.png
+[2025-08-28T20:45:22.334Z] [CONSOLE DEBUG] 🍾 App initializedStateFromStorage complete, setting initializedState to true
+[2025-08-28T20:45:22.335Z] [CONSOLE DEBUG] 🍾 App initializedStateFromStorage complete, setting initializedState to true
+[2025-08-28T20:45:22.343Z] [NETWORK REQUEST] GET http://localhost:3000/FirstWelcome.svg
+[2025-08-28T20:45:22.535Z] [CONSOLE ERROR] ❌ Service Worker registration failed: TypeError: Failed to register a ServiceWorker for scope ('http://localhost:3000/') with script ('http://localhost:3000/api/serwist/sw.js'): ServiceWorker script evaluation failed
+[2025-08-28T20:45:22.542Z] [NETWORK REQUEST] POST http://localhost:3000/__nextjs_original-stack-frames
+[2025-08-28T20:45:23.264Z] [CONSOLE LOG] 🔍 Service Worker Debug Info:
+[2025-08-28T20:45:23.265Z] [CONSOLE LOG]   - Controller: null
+[2025-08-28T20:45:23.265Z] [CONSOLE LOG]   - Ready state: Promise
+[2025-08-28T20:45:25.087Z] [NETWORK REQUEST] GET http://localhost:3000/
+[2025-08-28T20:45:25.185Z] [NAVIGATION] http://localhost:3000/
+[2025-08-28T20:45:25.188Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/media/2f13ad8e538108e0-s.p.9b936cf7.woff2
+[2025-08-28T20:45:25.188Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2
+[2025-08-28T20:45:25.193Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__76ee6c42._.css
+[2025-08-28T20:45:25.195Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_d18b31e6._.js
+[2025-08-28T20:45:25.195Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8299_dist_compiled_react-dom-experimental_cjs_react-dom-client_development_e49e5c55.js
+[2025-08-28T20:45:25.195Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_react-dom-experimental_cjs_react-dom_development_e2a767a9.js
+[2025-08-28T20:45:25.195Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_react-dom-experimental_e64362dc._.js
+[2025-08-28T20:45:25.195Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_react-server-dom-turbopack-experimental_04639cb0._.js
+[2025-08-28T20:45:25.196Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_next-devtools_index_38edd7c0.js
+[2025-08-28T20:45:25.196Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_64620c7c._.js
+[2025-08-28T20:45:25.196Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_client_28d0ea1e._.js
+[2025-08-28T20:45:25.197Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_405edd66._.js
+[2025-08-28T20:45:25.197Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/69652_%40swc_helpers_cjs_77b72907._.js
+[2025-08-28T20:45:25.197Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_a0ff3932._.js
+[2025-08-28T20:45:25.197Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/turbopack-_269364af._.js
+[2025-08-28T20:45:25.197Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_4d98c6cc._.js
+[2025-08-28T20:45:25.197Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_icon_png_mjs_a63f96a9._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/node_modules__pnpm_62d84ca4._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_7fd899e9._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_c56761fe._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_layout_tsx_e4621d33._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_8417bbde._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_not-found_tsx_9038e7e2._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_3b9021aa._.js
+[2025-08-28T20:45:25.198Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_global-error_tsx_9038e7e2._.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_5e72877f._.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/_8157780b._.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_chunk-LENWM5WE_2f840461.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_chunk-AFOUTZ6L_84d074bb.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/d8f01_%40rocicorp_zero_out_a1a25b90._.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_crypto-browserify_index_fcb57beb.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_compiled_e60069d4._.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_dist_6ec891f9._.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/a9248_next_image_dda828a1.js
+[2025-08-28T20:45:25.199Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_hi_index_esm_1a6372a5.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_md_index_esm_ab8637de.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_ai_index_esm_a7691665.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_fa_index_esm_5561b5b7.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_bi_index_esm_bf4731ac.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_bs_index_esm_3a104287.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_vsc_index_esm_d7eba2b3.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/cc681_react-icons_lib_esm_e8a1d880._.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/3390a_%40hello-pangea_dnd_dist_dnd_esm_6695663b.js
+[2025-08-28T20:45:25.200Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/node_modules__pnpm_e3f1b2f6._.js
+[2025-08-28T20:45:25.201Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_(dynamic)_(songbook)_layout_tsx_9038e7e2._.js
+[2025-08-28T20:45:25.201Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/app_(dynamic)_(songbook)_page_tsx_bd05b18d._.js
+[2025-08-28T20:45:25.262Z] [CONSOLE INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[2025-08-28T20:45:25.278Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js
+[2025-08-28T20:45:25.278Z] [NETWORK REQUEST] GET http://localhost:3000/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_68b3f72a._.js
+[2025-08-28T20:45:25.318Z] [NETWORK REQUEST] GET http://localhost:3000/__nextjs_font/geist-latin.woff2
+[2025-08-28T20:45:25.389Z] [NAVIGATION] http://localhost:3000/
+[2025-08-28T20:45:25.445Z] [NETWORK REQUEST] GET http://localhost:3000/icon.png?icon.f195e279.png
+[2025-08-28T20:45:25.446Z] [NETWORK REQUEST] GET http://localhost:3000/manifest.json
+[2025-08-28T20:45:25.451Z] [CONSOLE LOG] 🎵 Registering service worker via @serwist/turbopack route: /api/serwist/sw.js
+[2025-08-28T20:45:25.452Z] [CONSOLE LOG] 🎵 Current service worker controller: null
+[2025-08-28T20:45:25.455Z] [NETWORK REQUEST] GET http://localhost:3000/icon-512.png
+[2025-08-28T20:45:25.509Z] [NETWORK REQUEST] GET http://localhost:3000/icon-white-48.png
+[2025-08-28T20:45:25.510Z] [CONSOLE DEBUG] 🍾 App initializedStateFromStorage complete, setting initializedState to true
+[2025-08-28T20:45:25.510Z] [CONSOLE DEBUG] 🍾 App initializedStateFromStorage complete, setting initializedState to true
+[2025-08-28T20:45:25.520Z] [NETWORK REQUEST] GET http://localhost:3000/FirstWelcome.svg
+[2025-08-28T20:45:25.724Z] [CONSOLE ERROR] ❌ Service Worker registration failed: TypeError: Failed to register a ServiceWorker for scope ('http://localhost:3000/') with script ('http://localhost:3000/api/serwist/sw.js'): ServiceWorker script evaluation failed
+[2025-08-28T20:45:25.726Z] [NETWORK REQUEST] POST http://localhost:3000/__nextjs_original-stack-frames
+[2025-08-28T20:45:26.453Z] [CONSOLE LOG] 🔍 Service Worker Debug Info:
+[2025-08-28T20:45:26.454Z] [CONSOLE LOG]   - Controller: null
+[2025-08-28T20:45:26.454Z] [CONSOLE LOG]   - Ready state: Promise
+[2025-08-28T20:47:33.574Z] [CONSOLE LOG] [Fast Refresh] rebuilding
+[2025-08-28T20:47:33.638Z] [CONSOLE LOG] [Fast Refresh] done in 156ms
