@@ -26,10 +26,17 @@ echo "🚀 Starting Chrome CDP development environment..."
 echo "📁 Project directory: $PROJECT_DIR"
 echo "🔧 Server mode: $SERVER_MODE"
 
+# Stop any existing processes for clean restart
+echo "🧹 Stopping existing processes..."
+pkill -f 'browser-logger' 2>/dev/null && echo "   Stopped existing browser logger" || true
+pkill -f 'pnpm dev' 2>/dev/null && echo "   Stopped existing dev server" || true
+pkill -f 'pnpm start' 2>/dev/null && echo "   Stopped existing production server" || true
+
 # Clear previous log files for fresh session
 echo "🧹 Clearing previous logs..."
 > ~/chrome-cdp-tools/server.log
 > ~/chrome-cdp-tools/browser.log
+> ~/chrome-cdp-tools/browser-logger.log
 
 # Check if any server is running on port 3000
 if curl -s http://localhost:3000 >/dev/null 2>&1; then
@@ -91,8 +98,16 @@ echo "✅ Chrome debugging active!"
 
 # Start browser logger
 echo "📊 Starting browser logger..."
-npx tsx ~/chrome-cdp-tools/browser-logger.ts > /dev/null 2>&1 &
+npx tsx ~/chrome-cdp-tools/browser-logger.ts > ~/chrome-cdp-tools/browser-logger.log 2>&1 &
 LOGGER_PID=$!
+
+# Wait a moment and check if logger is still running
+sleep 2
+if ! kill -0 $LOGGER_PID 2>/dev/null; then
+    echo "❌ Browser logger failed to start or connect to Chrome"
+    echo "📋 Check browser-logger.log for details"
+    exit 1
+fi
 echo "✅ Browser logger started (PID: $LOGGER_PID)"
 
 # Set up cleanup on exit
