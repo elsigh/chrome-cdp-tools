@@ -1,0 +1,15 @@
+{
+  "name": "chrome-cdp-tools",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "./start.sh"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "@types/node": "^22.8.7"
+  }
+}

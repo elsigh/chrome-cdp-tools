@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
-const BROWSER_LOG_FILE = join(process.env.HOME!, 'chrome-cdp-tools', 'browser.log');
+const BROWSER_LOG_FILE = join(__dirname, 'browser.log');
 const CDP_PORT = 9222;
 const TARGET_HOST = 'localhost:3000';
 

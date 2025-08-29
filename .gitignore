@@ -1,0 +1,4 @@
+node_modules
+profile/*
+pnpm-lock.yaml
+*.log
